@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food Types</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Atlas</p>
+    <h1>Food Types</h1>
+    <p class="sub">Every group on the plate, what it gives you, and where you'll find it.</p>
+    <input id="search" type="search" placeholder="Search foods, dishes, nutrients…" autocomplete="off" />
+    <nav id="categories" class="chips" aria-label="Categories"></nav>
+  </header>
+  <main>
+    <p id="count" class="count"></p>
+    <section id="grid" class="grid"></section>
+  </main>
+  <dialog id="detail"></dialog>
+  <footer>Rust · Axum · TypeScript</footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

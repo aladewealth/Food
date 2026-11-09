@@ -1,0 +1,38 @@
+:root {
+  --bg: #0b0c0f; --panel: #14161b; --line: #23262e; --text: #eceef2; --muted: #8a8f9c;
+  --Grains: #e8c26a; --Tubers: #c99b6d; --Legumes: #9bc46a; --Proteins: #e8785f;
+  --Vegetables: #5fc48a; --Fruits: #f0a04b; --Dairy: #a8c8f0; --Fats: #e0d05a; --Nuts: #c58fd6;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 16px/1.5 Inter, system-ui, -apple-system, sans-serif; }
+.hero { max-width: 1100px; margin: 0 auto; padding: 72px 24px 24px; }
+.eyebrow { color: var(--muted); letter-spacing: .2em; text-transform: uppercase; font-size: 12px; }
+h1 { font-size: clamp(40px, 8vw, 80px); letter-spacing: -.03em; line-height: 1; margin: 8px 0 12px; }
+.sub { color: var(--muted); max-width: 520px; }
+#search { width: 100%; margin-top: 32px; padding: 14px 18px; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--panel); color: var(--text); font-size: 16px; outline: none; }
+#search:focus { border-color: #4a4f5c; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.chip { border: 1px solid var(--line); background: transparent; color: var(--muted); padding: 6px 14px;
+  border-radius: 999px; cursor: pointer; font-size: 14px; transition: .15s; }
+.chip:hover { color: var(--text); }
+.chip.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+main { max-width: 1100px; margin: 0 auto; padding: 0 24px 64px; }
+.count { color: var(--muted); font-size: 14px; margin: 16px 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 20px; cursor: pointer;
+  transition: transform .15s, border-color .15s; position: relative; overflow: hidden; }
+.card:hover { transform: translateY(-2px); border-color: #3a3e48; }
+.card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--accent); }
+.tag { font-size: 12px; color: var(--accent); text-transform: uppercase; letter-spacing: .1em; }
+.card h2 { font-size: 22px; margin: 6px 0; }
+.card p { color: var(--muted); font-size: 14px; }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.pill { font-size: 12px; padding: 3px 10px; border-radius: 999px; background: #1d2027; color: #c4c8d2; }
+dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 20px;
+  max-width: 480px; width: calc(100% - 32px); padding: 28px; }
+dialog::backdrop { background: rgba(0,0,0,.6); backdrop-filter: blur(4px); }
+dialog h3 { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; margin: 20px 0 8px; }
+dialog button { margin-top: 24px; background: var(--text); color: var(--bg); border: 0; padding: 10px 18px; border-radius: 10px; cursor: pointer; }
+.empty { color: var(--muted); grid-column: 1 / -1; padding: 40px 0; text-align: center; }
+footer { text-align: center; color: var(--muted); font-size: 12px; padding: 32px; border-top: 1px solid var(--line); }
