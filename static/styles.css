@@ -20,7 +20,7 @@ h1 { font-size: clamp(40px, 8vw, 80px); letter-spacing: -.03em; line-height: 1; 
 main { max-width: 1100px; margin: 0 auto; padding: 0 24px 64px; }
 .count { color: var(--muted); font-size: 14px; margin: 16px 0; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
-.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 20px; cursor: pointer;
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 0 20px 20px; cursor: pointer;
   transition: transform .15s, border-color .15s; position: relative; overflow: hidden; }
 .card:hover { transform: translateY(-2px); border-color: #3a3e48; }
 .card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--accent); }
@@ -36,3 +36,9 @@ dialog h3 { font-size: 13px; color: var(--muted); text-transform: uppercase; let
 dialog button { margin-top: 24px; background: var(--text); color: var(--bg); border: 0; padding: 10px 18px; border-radius: 10px; cursor: pointer; }
 .empty { color: var(--muted); grid-column: 1 / -1; padding: 40px 0; text-align: center; }
 footer { text-align: center; color: var(--muted); font-size: 12px; padding: 32px; border-top: 1px solid var(--line); }
+.thumb { display: block; width: calc(100% + 40px); margin: 0 -20px 16px; aspect-ratio: 16 / 10; object-fit: cover;
+  background: #1d2027; filter: saturate(.9); transition: filter .2s; }
+.card:hover .thumb { filter: saturate(1.1); }
+.hero-img { display: block; width: calc(100% + 56px); margin: -28px -28px 20px; aspect-ratio: 16 / 9; object-fit: cover;
+  border-radius: 20px 20px 0 0; }
+dialog { overflow: hidden auto; }

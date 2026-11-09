@@ -22,7 +22,11 @@ cargo run --release
 # open http://localhost:3000   (set ADDR=127.0.0.1:8080 to change)
 ```
 
+## Images
+Photos live in `static/images/<id>.jpg` (640px, from Wikimedia Commons). Credits and licences are in `CREDITS.md`.
+
 ## Extend
 Add a food by appending a `Food { ... }` entry to `FOODS` in `src/main.rs`.
 New categories appear automatically; give them a colour in `styles.css` as `--<FirstWord>: #hex;`.
-Next steps: move data to SQLite (sqlx), add images, add a POST endpoint for admin edits.
+For a new food, add `static/images/<id>.jpg` and set `image` in its entry.
+Next steps: move data to SQLite (sqlx), add a POST endpoint for admin edits.

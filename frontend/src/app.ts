@@ -1,5 +1,6 @@
 interface Food {
   id: string;
+  image: string;
   name: string;
   category: string;
   description: string;
@@ -46,6 +47,7 @@ async function loadFoods(): Promise<void> {
 
 function card(f: Food): string {
   return `<article class="card" data-id="${f.id}" style="--accent:${accent(f.category)}">
+    <img class="thumb" src="${esc(f.image)}" alt="${esc(f.name)}" loading="lazy" />
     <span class="tag">${esc(f.category)}</span>
     <h2>${esc(f.name)}</h2>
     <p>${esc(f.description)}</p>
@@ -56,6 +58,7 @@ function card(f: Food): string {
 async function openDetail(id: string): Promise<void> {
   const f = await api<Food>(`/api/foods/${encodeURIComponent(id)}`);
   detail.innerHTML = `
+    <img class="hero-img" src="${esc(f.image)}" alt="${esc(f.name)}" />
     <span class="tag" style="--accent:${accent(f.category)};color:var(--accent)">${esc(f.category)}</span>
     <h2 style="font-size:32px;margin-top:6px">${esc(f.name)}</h2>
     <p style="color:var(--muted)">${esc(f.description)}</p>

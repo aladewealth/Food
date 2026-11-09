@@ -1,0 +1,28 @@
+# Image credits
+All photos from Wikimedia Commons, resized to 640px. Licences as listed.
+- **rice**: [File:20201102.Hengnan.Hybrid rice Sanyou-1.6.jpg](https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg) by China News Service, CC BY 3.0
+- **maize**: [File:Maize Cobs - geograph.org.uk - 984477.jpg](https://commons.wikimedia.org/wiki/File:Maize_Cobs_-_geograph.org.uk_-_984477.jpg) by Sarah Smith, CC BY-SA 2.0
+- **wheat**: [File:Vehnäpelto 6.jpg](https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg) by kallerna, CC BY-SA 4.0
+- **yam**: [File:Yam at monday market kaduna state 01.jpg](https://commons.wikimedia.org/wiki/File:Yam_at_monday_market_kaduna_state_01.jpg) by Dorcas Atule, CC BY-SA 4.0
+- **cassava**: [File:Freshly harvested cassava roots in a yellow basin.png](https://commons.wikimedia.org/wiki/File:Freshly_harvested_cassava_roots_in_a_yellow_basin.png) by Lebu Ayiga, CC BY-SA 4.0
+- **potato**: [File:Patates.jpg](https://commons.wikimedia.org/wiki/File:Patates.jpg) by Scott Bauer, USDA ARS, Public domain
+- **beans**: [File:Black eyed peas food.jpg](https://commons.wikimedia.org/wiki/File:Black_eyed_peas_food.jpg) by Kuttykrishnan Photos, CC0
+- **lentils**: [File:3 types of lentil.jpg](https://commons.wikimedia.org/wiki/File:3_types_of_lentil.jpg) by User:Justinc, CC BY-SA 2.0
+- **groundnut**: [File:Shelled Peanuts in a Bowl (32910711266).jpg](https://commons.wikimedia.org/wiki/File:Shelled_Peanuts_in_a_Bowl_(32910711266).jpg) by NIAID, CC BY 2.0
+- **chicken**: [File:Chicken Drumsticks on a Grill.jpg](https://commons.wikimedia.org/wiki/File:Chicken_Drumsticks_on_a_Grill.jpg) by ArtoftheArtist IAm, CC BY-SA 4.0
+- **beef**: [File:Standing-rib-roast.jpg](https://commons.wikimedia.org/wiki/File:Standing-rib-roast.jpg) by Michael C. Berch, aka MCB at en.wikipedia, CC BY-SA 2.5
+- **fish**: [File:Fish stuffed with Thai herbs.jpg](https://commons.wikimedia.org/wiki/File:Fish_stuffed_with_Thai_herbs.jpg) by User:Mattes, Public domain
+- **eggs**: [File:Huevo frito.jpg](https://commons.wikimedia.org/wiki/File:Huevo_frito.jpg) by Horacio Cambeiro, CC BY-SA 4.0
+- **spinach**: [File:Spinach leaves.jpg](https://commons.wikimedia.org/wiki/File:Spinach_leaves.jpg) by Nillerdk, CC BY 3.0
+- **okra**: [File:Hong Kong Okra Aug 25 2012.JPG](https://commons.wikimedia.org/wiki/File:Hong_Kong_Okra_Aug_25_2012.JPG) by Earth100, CC BY-SA 3.0
+- **tomato**: [File:Tomato je.jpg](https://commons.wikimedia.org/wiki/File:Tomato_je.jpg) by Softeis, CC BY-SA 3.0
+- **carrot**: [File:Vegetable-Carrot-Bundle-wStalks.jpg](https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg) by Evan-Amos, Public domain
+- **plantain**: [File:Ripe plantains.jpg](https://commons.wikimedia.org/wiki/File:Ripe_plantains.jpg) by Vis M, CC BY-SA 4.0
+- **mango**: [File:Mangos - single and halved.jpg](https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg) by Ivar Leidus, CC BY-SA 4.0
+- **orange**: [File:Oranges - whole-halved-segment.jpg](https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg) by Ivar Leidus, CC BY-SA 4.0
+- **milk**: [File:Glass of Milk (33657535532).jpg](https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg) by NIAID, CC BY 2.0
+- **yoghurt**: [File:Joghurt.jpg](https://commons.wikimedia.org/wiki/File:Joghurt.jpg) by No machine-readable author provided. Rainer Zenz assumed (based on copyright claims)., CC BY-SA 3.0
+- **cheese**: [File:Cheese platter.jpg](https://commons.wikimedia.org/wiki/File:Cheese_platter.jpg) by Unknown, CC BY-SA 3.0
+- **palm-oil**: [File:Palm oil.jpg](https://commons.wikimedia.org/wiki/File:Palm_oil.jpg) by Achim Raschka, CC BY-SA 4.0
+- **egusi**: [File:EGUSI.JPG](https://commons.wikimedia.org/wiki/File:EGUSI.JPG) by Zz411 at English Wikipedia, CC BY-SA 3.0
+- **cashew**: [File:Roasted Cashew Nuts (52746470588).jpg](https://commons.wikimedia.org/wiki/File:Roasted_Cashew_Nuts_(52746470588).jpg) by Choo Yut Shing from Singapore, Singapore, CC BY 2.0
