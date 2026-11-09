@@ -3,23 +3,34 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
   <title>Food Types</title>
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <header class="hero">
-    <p class="eyebrow">Atlas</p>
-    <h1>Food Types</h1>
-    <p class="sub">Every group on the plate, what it gives you, and where you'll find it.</p>
-    <input id="search" type="search" placeholder="Search foods, dishes, nutrients…" autocomplete="off" />
-    <nav id="categories" class="chips" aria-label="Categories"></nav>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="/">Food Types</a>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        <input id="search" type="search" placeholder="Search" autocomplete="off" />
+      </label>
+    </div>
+    <nav id="categories" class="wrap tabs" aria-label="Categories"></nav>
   </header>
-  <main>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1>What's on the plate.</h1>
+      <p>Nine food groups, what each one gives you, and the dishes you'll find them in.</p>
+    </section>
     <p id="count" class="count"></p>
     <section id="grid" class="grid"></section>
   </main>
-  <dialog id="detail"></dialog>
-  <footer>Rust · Axum · TypeScript</footer>
+
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+
+  <footer class="wrap foot">Photos from Wikimedia Commons · Built with Rust and TypeScript</footer>
   <script type="module" src="/app.js"></script>
 </body>
 </html>
