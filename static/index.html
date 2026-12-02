@@ -4,25 +4,26 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
-  <title>Food Types</title>
+  <title>Food Types · The encyclopedia of food</title>
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
   <header class="top">
     <div class="wrap top-row">
-      <a class="brand" href="/">Food Types</a>
+      <a class="brand" href="/">Food<span>Types</span></a>
       <label class="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-        <input id="search" type="search" placeholder="Search" autocomplete="off" />
+        <input id="search" type="search" placeholder="Search 195 foods, dishes, nutrients" autocomplete="off" />
       </label>
     </div>
-    <nav id="categories" class="wrap tabs" aria-label="Categories"></nav>
+    <nav id="categories" class="wrap chips" aria-label="Categories"></nav>
   </header>
 
   <main class="wrap">
-    <section class="intro">
-      <h1>What's on the plate.</h1>
-      <p>Nine food groups, what each one gives you, and the dishes you'll find them in.</p>
+    <section class="hero">
+      <p class="kicker">The encyclopedia of food</p>
+      <h1>Every food, <em>one page</em>.</h1>
+      <p class="lede">What each food gives you, where it comes from, and the dishes it lands in. From grains and tubers to herbs, sweeteners and brews.</p>
     </section>
     <p id="count" class="count"></p>
     <section id="grid" class="grid"></section>
@@ -30,7 +31,10 @@
 
   <dialog id="detail" aria-labelledby="detail-title"></dialog>
 
-  <footer class="wrap foot">Photos from Wikimedia Commons · Built with Rust and TypeScript</footer>
+  <footer class="wrap foot">
+    <span>Photos from Wikimedia Commons</span>
+    <span>Built with Rust and TypeScript</span>
+  </footer>
   <script type="module" src="/app.js"></script>
 </body>
 </html>

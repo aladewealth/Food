@@ -16,9 +16,19 @@ async function api(path) {
     return res.json();
 }
 async function loadCategories() {
-    const cats = await api("/api/categories");
+    const [cats, all] = await Promise.all([
+        api("/api/categories"),
+        api("/api/foods?category=&q=&page_size=500"),
+    ]);
+    const counts = new Map();
+    for (const f of all)
+        counts.set(f.category, (counts.get(f.category) ?? 0) + 1);
+    const total = all.length;
     tabs.innerHTML = ["All", ...cats]
-        .map((c) => `<button class="tab${c === category ? " active" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`)
+        .map((c) => {
+        const n = c === "All" ? total : (counts.get(c) ?? 0);
+        return `<button class="tab${c === category ? " active" : ""}" data-cat="${esc(c)}">${esc(c)}<small>${n}</small></button>`;
+    })
         .join("");
 }
 async function loadFoods() {
@@ -28,20 +38,25 @@ async function loadFoods() {
     grid.innerHTML = foods.length ? foods.map(card).join("") : `<p class="empty">No foods match “${esc(search.value)}”.</p>`;
 }
 function card(f) {
+    const slug = f.category.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
     return `<button class="card" data-id="${esc(f.id)}">
-    <span class="ph">${f.image ? `<img src="${esc(f.image)}" alt="" loading="lazy" />` : `<span class="ph-fallback">${esc(f.name.charAt(0))}</span>`}</span>
+    <span class="ph">${f.image ? `<img src="${esc(f.image)}" alt="" loading="lazy" />` : `<span class="ph-fallback tile-${slug}">${esc(f.name.charAt(0))}</span>`}</span>
     <span class="name">${esc(f.name)}</span>
-    <span class="meta">${esc(f.category)}</span>
+    <span class="meta">${esc(f.origin ? `${f.category} · ${f.origin}` : f.category)}</span>
   </button>`;
 }
 async function openDetail(id) {
     const f = await api(`/api/foods/${encodeURIComponent(id)}`);
+    const slug = f.category.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
     detail.innerHTML = `
     <button class="close" aria-label="Close">×</button>
-    ${f.image ? `<img class="d-img" src="${esc(f.image)}" alt="${esc(f.name)}" />` : ""}
+    ${f.image
+        ? `<img class="d-img" src="${esc(f.image)}" alt="${esc(f.name)}" />`
+        : `<div class="d-img ph-fallback tile-${slug}" style="font-size:88px">${esc(f.name.charAt(0))}</div>`}
     <div class="d-body">
-      <span class="d-cat">${esc(f.category)}${f.origin ? ` · ${esc(f.origin)}` : ""}</span>
+      <span class="d-cat">${esc(f.category)}</span>
       <h2 id="detail-title">${esc(f.name)}</h2>
+      ${f.origin ? `<p class="d-origin">${esc(f.origin)}</p>` : ""}
       <p>${esc(f.description)}</p>
       <h3>Key nutrients</h3>${items(f.nutrients)}
       <h3>Found in</h3>${items(f.examples)}
