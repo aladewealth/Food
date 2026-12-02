@@ -101,3 +101,9 @@ dialog[open] { animation: rise .2s ease-out; }
   .search { flex-basis: 180px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Image fallback */
+.ph-fallback {
+  display: flex; align-items: center; justify-content: center; height: 100%;
+  font-size: 44px; font-weight: 600; color: var(--muted); letter-spacing: -.02em;
+}

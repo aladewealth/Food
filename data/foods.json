@@ -1,0 +1,3812 @@
+[
+ {
+  "id": "rice",
+  "name": "Rice",
+  "aliases": [
+   "paddy",
+   "ofada"
+  ],
+  "category": "Grains",
+  "description": "A staple cereal grain eaten by over half the world, boiled, fried or cooked into jollof.",
+  "nutrients": [
+   "Carbohydrates",
+   "B vitamins",
+   "Manganese"
+  ],
+  "examples": [
+   "Jollof rice",
+   "Fried rice",
+   "Ofada rice"
+  ],
+  "origin": "Asia",
+  "image": "/images/rice.jpg"
+ },
+ {
+  "id": "maize",
+  "name": "Maize",
+  "aliases": [
+   "corn",
+   "ogi"
+  ],
+  "category": "Grains",
+  "description": "Corn, eaten fresh, roasted, or ground into flour and pap.",
+  "nutrients": [
+   "Carbohydrates",
+   "Fibre",
+   "Vitamin B6"
+  ],
+  "examples": [
+   "Roasted corn",
+   "Pap (ogi)",
+   "Tortillas"
+  ],
+  "origin": "Americas",
+  "image": "/images/maize.jpg"
+ },
+ {
+  "id": "wheat",
+  "name": "Wheat",
+  "aliases": [],
+  "category": "Grains",
+  "description": "Milled into flour for bread, pasta and pastries.",
+  "nutrients": [
+   "Carbohydrates",
+   "Protein",
+   "Fibre"
+  ],
+  "examples": [
+   "Bread",
+   "Spaghetti",
+   "Semolina"
+  ],
+  "origin": "Middle East",
+  "image": "/images/wheat.jpg"
+ },
+ {
+  "id": "yam",
+  "name": "Yam",
+  "aliases": [
+   "puna yam",
+   "white yam"
+  ],
+  "category": "Tubers",
+  "description": "A starchy tuber central to West African cooking, boiled, fried or pounded.",
+  "nutrients": [
+   "Carbohydrates",
+   "Potassium",
+   "Vitamin C"
+  ],
+  "examples": [
+   "Pounded yam",
+   "Yam porridge",
+   "Dodo-style fried yam"
+  ],
+  "origin": "West Africa",
+  "image": "/images/yam.jpg"
+ },
+ {
+  "id": "cassava",
+  "name": "Cassava",
+  "aliases": [
+   "manioc",
+   "garri"
+  ],
+  "category": "Tubers",
+  "description": "A hardy root processed into garri, fufu and tapioca.",
+  "nutrients": [
+   "Carbohydrates",
+   "Vitamin C"
+  ],
+  "examples": [
+   "Garri",
+   "Fufu",
+   "Tapioca"
+  ],
+  "origin": "South America",
+  "image": "/images/cassava.jpg"
+ },
+ {
+  "id": "potato",
+  "name": "Potato",
+  "aliases": [
+   "irish potato"
+  ],
+  "category": "Tubers",
+  "description": "A versatile tuber, baked, mashed or fried.",
+  "nutrients": [
+   "Carbohydrates",
+   "Potassium",
+   "Vitamin C"
+  ],
+  "examples": [
+   "Chips",
+   "Mashed potato",
+   "Sweet potato"
+  ],
+  "origin": "Andes",
+  "image": "/images/potato.jpg"
+ },
+ {
+  "id": "beans",
+  "name": "Beans",
+  "aliases": [
+   "brown beans",
+   "honey beans"
+  ],
+  "category": "Legumes",
+  "description": "Protein-rich seeds that power moi moi, akara and ewa agoyin.",
+  "nutrients": [
+   "Protein",
+   "Fibre",
+   "Iron",
+   "Folate"
+  ],
+  "examples": [
+   "Moi moi",
+   "Akara",
+   "Ewa agoyin"
+  ],
+  "origin": "Global",
+  "image": "/images/beans.jpg"
+ },
+ {
+  "id": "lentils",
+  "name": "Lentils",
+  "aliases": [
+   "dal"
+  ],
+  "category": "Legumes",
+  "description": "Quick-cooking pulses common in stews and dals.",
+  "nutrients": [
+   "Protein",
+   "Fibre",
+   "Iron"
+  ],
+  "examples": [
+   "Dal",
+   "Lentil soup"
+  ],
+  "origin": "Middle East",
+  "image": "/images/lentils.jpg"
+ },
+ {
+  "id": "groundnut",
+  "name": "Groundnut",
+  "aliases": [
+   "peanuts"
+  ],
+  "category": "Legumes",
+  "description": "Peanuts, eaten roasted, as paste, or in soups and kuli-kuli.",
+  "nutrients": [
+   "Protein",
+   "Healthy fats",
+   "Vitamin E"
+  ],
+  "examples": [
+   "Kuli-kuli",
+   "Peanut butter",
+   "Groundnut soup"
+  ],
+  "origin": "South America",
+  "image": "/images/groundnut.jpg"
+ },
+ {
+  "id": "chicken",
+  "name": "Chicken",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "The most widely eaten meat, grilled, fried or stewed.",
+  "nutrients": [
+   "Protein",
+   "Niacin",
+   "Selenium"
+  ],
+  "examples": [
+   "Peppered chicken",
+   "Suya-style chicken",
+   "Chicken stew"
+  ],
+  "origin": "Global",
+  "image": "/images/chicken.jpg"
+ },
+ {
+  "id": "beef",
+  "name": "Beef",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Red meat used in suya, stews and soups.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Zinc",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Suya",
+   "Beef stew",
+   "Asun-style beef"
+  ],
+  "origin": "Global",
+  "image": "/images/beef.jpg"
+ },
+ {
+  "id": "fish",
+  "name": "Fish",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Fresh, smoked or dried, a key protein in coastal and riverine diets.",
+  "nutrients": [
+   "Protein",
+   "Omega-3",
+   "Vitamin D"
+  ],
+  "examples": [
+   "Pepper soup",
+   "Grilled tilapia",
+   "Smoked catfish"
+  ],
+  "origin": "Global",
+  "image": "/images/fish.jpg"
+ },
+ {
+  "id": "eggs",
+  "name": "Eggs",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Cheap, complete protein that cooks in minutes.",
+  "nutrients": [
+   "Protein",
+   "Choline",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Boiled egg",
+   "Omelette",
+   "Egg sauce"
+  ],
+  "origin": "Global",
+  "image": "/images/eggs.jpg"
+ },
+ {
+  "id": "spinach",
+  "name": "Spinach",
+  "aliases": [
+   "efo tete"
+  ],
+  "category": "Vegetables",
+  "description": "Leafy green cooked into efo riro and stews.",
+  "nutrients": [
+   "Iron",
+   "Vitamin K",
+   "Folate"
+  ],
+  "examples": [
+   "Efo riro",
+   "Sauteed greens"
+  ],
+  "origin": "Middle East",
+  "image": "/images/spinach.jpg"
+ },
+ {
+  "id": "okra",
+  "name": "Okra",
+  "aliases": [
+   "lady's finger",
+   "okra soup"
+  ],
+  "category": "Vegetables",
+  "description": "A pod vegetable that thickens soups.",
+  "nutrients": [
+   "Fibre",
+   "Vitamin C",
+   "Vitamin K"
+  ],
+  "examples": [
+   "Okra soup",
+   "Gumbo"
+  ],
+  "origin": "Africa",
+  "image": "/images/okra.jpg"
+ },
+ {
+  "id": "tomato",
+  "name": "Tomato",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "The base of countless stews and sauces.",
+  "nutrients": [
+   "Vitamin C",
+   "Lycopene",
+   "Potassium"
+  ],
+  "examples": [
+   "Tomato stew",
+   "Salads"
+  ],
+  "origin": "Americas",
+  "image": "/images/tomato.jpg"
+ },
+ {
+  "id": "carrot",
+  "name": "Carrot",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "A sweet root vegetable eaten raw or cooked.",
+  "nutrients": [
+   "Vitamin A",
+   "Fibre"
+  ],
+  "examples": [
+   "Salads",
+   "Fried rice"
+  ],
+  "origin": "Afghanistan region",
+  "image": "/images/carrot.jpg"
+ },
+ {
+  "id": "plantain",
+  "name": "Plantain",
+  "aliases": [
+   "dodo"
+  ],
+  "category": "Fruits",
+  "description": "A cooking banana, fried ripe as dodo or eaten unripe boiled.",
+  "nutrients": [
+   "Carbohydrates",
+   "Potassium",
+   "Vitamin A"
+  ],
+  "examples": [
+   "Dodo",
+   "Plantain chips",
+   "Boli"
+  ],
+  "origin": "West Africa / Caribbean",
+  "image": "/images/plantain.jpg"
+ },
+ {
+  "id": "mango",
+  "name": "Mango",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "A sweet tropical fruit at its best in the dry season.",
+  "nutrients": [
+   "Vitamin C",
+   "Vitamin A",
+   "Fibre"
+  ],
+  "examples": [
+   "Fresh mango",
+   "Smoothies"
+  ],
+  "origin": "South Asia",
+  "image": "/images/mango.jpg"
+ },
+ {
+  "id": "orange",
+  "name": "Orange",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "A citrus fruit eaten fresh or juiced.",
+  "nutrients": [
+   "Vitamin C",
+   "Fibre",
+   "Folate"
+  ],
+  "examples": [
+   "Fresh orange",
+   "Orange juice"
+  ],
+  "origin": "Asia",
+  "image": "/images/orange.jpg"
+ },
+ {
+  "id": "milk",
+  "name": "Milk",
+  "aliases": [],
+  "category": "Dairy",
+  "description": "Liquid dairy for drinking, tea and cereal.",
+  "nutrients": [
+   "Calcium",
+   "Protein",
+   "Vitamin D"
+  ],
+  "examples": [
+   "Tea with milk",
+   "Fura da nono"
+  ],
+  "origin": "Global",
+  "image": "/images/milk.jpg"
+ },
+ {
+  "id": "yoghurt",
+  "name": "Yoghurt",
+  "aliases": [
+   "yogurt"
+  ],
+  "category": "Dairy",
+  "description": "Fermented milk with live cultures.",
+  "nutrients": [
+   "Protein",
+   "Calcium",
+   "Probiotics"
+  ],
+  "examples": [
+   "Plain yoghurt",
+   "Fura da nono"
+  ],
+  "origin": "Middle East / Balkans",
+  "image": "/images/yoghurt.jpg"
+ },
+ {
+  "id": "cheese",
+  "name": "Cheese",
+  "aliases": [
+   "wara"
+  ],
+  "category": "Dairy",
+  "description": "Concentrated dairy, from soft wara to hard aged cheeses.",
+  "nutrients": [
+   "Calcium",
+   "Protein",
+   "Fat"
+  ],
+  "examples": [
+   "Wara",
+   "Cheddar"
+  ],
+  "origin": "Global",
+  "image": "/images/cheese.jpg"
+ },
+ {
+  "id": "palm-oil",
+  "name": "Palm Oil",
+  "aliases": [
+   "red oil"
+  ],
+  "category": "Fats & Oils",
+  "description": "Red oil that gives many West African soups their colour.",
+  "nutrients": [
+   "Vitamin A",
+   "Vitamin E",
+   "Fat"
+  ],
+  "examples": [
+   "Banga soup",
+   "Ofe akwu",
+   "Stews"
+  ],
+  "origin": "West Africa",
+  "image": "/images/palm-oil.jpg"
+ },
+ {
+  "id": "egusi",
+  "name": "Egusi",
+  "aliases": [
+   "melon seeds"
+  ],
+  "category": "Nuts & Seeds",
+  "description": "Ground melon seeds that thicken one of Nigeria's best-loved soups.",
+  "nutrients": [
+   "Protein",
+   "Healthy fats",
+   "Magnesium"
+  ],
+  "examples": [
+   "Egusi soup"
+  ],
+  "origin": "West Africa",
+  "image": "/images/egusi.jpg"
+ },
+ {
+  "id": "cashew",
+  "name": "Cashew",
+  "aliases": [],
+  "category": "Nuts & Seeds",
+  "description": "A rich nut eaten roasted as a snack.",
+  "nutrients": [
+   "Healthy fats",
+   "Magnesium",
+   "Zinc"
+  ],
+  "examples": [
+   "Roasted cashews"
+  ],
+  "origin": "Brazil",
+  "image": "/images/cashew.jpg"
+ },
+ {
+  "id": "barley",
+  "name": "Barley",
+  "aliases": [
+   "pearl barley"
+  ],
+  "category": "Grains",
+  "description": "A chewy ancient grain used in soups, stews and malting for beer.",
+  "nutrients": [
+   "Fibre",
+   "Beta-glucan",
+   "Selenium"
+  ],
+  "examples": [
+   "Barley soup",
+   "Malt for beer"
+  ],
+  "origin": "Middle East",
+  "image": null
+ },
+ {
+  "id": "oats",
+  "name": "Oats",
+  "aliases": [
+   "oatmeal"
+  ],
+  "category": "Grains",
+  "description": "A soft grain eaten as porridge or baked into granola and cookies.",
+  "nutrients": [
+   "Fibre",
+   "Beta-glucan",
+   "Manganese"
+  ],
+  "examples": [
+   "Porridge",
+   "Granola",
+   "Overnight oats"
+  ],
+  "origin": "Northern Europe",
+  "image": null
+ },
+ {
+  "id": "rye",
+  "name": "Rye",
+  "aliases": [],
+  "category": "Grains",
+  "description": "A hardy grain behind dense dark breads and crispbreads.",
+  "nutrients": [
+   "Fibre",
+   "B vitamins",
+   "Magnesium"
+  ],
+  "examples": [
+   "Rye bread",
+   "Crispbread"
+  ],
+  "origin": "Central Europe",
+  "image": null
+ },
+ {
+  "id": "millet",
+  "name": "Millet",
+  "aliases": [],
+  "category": "Grains",
+  "description": "Small round grains staple across the Sahel, cooked as tuwo or porridge.",
+  "nutrients": [
+   "Magnesium",
+   "Phosphorus",
+   "Fibre"
+  ],
+  "examples": [
+   "Tuwo",
+   "Millet porridge",
+   "Fura"
+  ],
+  "origin": "Africa / Asia",
+  "image": null
+ },
+ {
+  "id": "sorghum",
+  "name": "Sorghum",
+  "aliases": [
+   "guinea corn"
+  ],
+  "category": "Grains",
+  "description": "A drought-tolerant cereal ground into flour and brewed in much of Africa.",
+  "nutrients": [
+   "Fibre",
+   "Iron",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Guinea corn porridge",
+   "Burukutu (traditional brew)"
+  ],
+  "origin": "Africa",
+  "image": null
+ },
+ {
+  "id": "teff",
+  "name": "Teff",
+  "aliases": [],
+  "category": "Grains",
+  "description": "A tiny Ethiopian grain fermented into injera, the spongy sour flatbread.",
+  "nutrients": [
+   "Iron",
+   "Calcium",
+   "Protein"
+  ],
+  "examples": [
+   "Injera"
+  ],
+  "origin": "Ethiopia",
+  "image": null
+ },
+ {
+  "id": "quinoa",
+  "name": "Quinoa",
+  "aliases": [
+   "kinwa"
+  ],
+  "category": "Grains",
+  "description": "A protein-complete seed cooked like rice, popular in grain bowls.",
+  "nutrients": [
+   "Protein",
+   "Fibre",
+   "Magnesium"
+  ],
+  "examples": [
+   "Quinoa bowls",
+   "Salads"
+  ],
+  "origin": "Andes",
+  "image": null
+ },
+ {
+  "id": "buckwheat",
+  "name": "Buckwheat",
+  "aliases": [
+   "kasha"
+  ],
+  "category": "Grains",
+  "description": "A seed eaten like a grain, ground into soba noodles and blini.",
+  "nutrients": [
+   "Fibre",
+   "Magnesium",
+   "Rutin"
+  ],
+  "examples": [
+   "Soba noodles",
+   "Kasha"
+  ],
+  "origin": "Asia",
+  "image": null
+ },
+ {
+  "id": "fonio",
+  "name": "Fonio",
+  "aliases": [
+   "acha"
+  ],
+  "category": "Grains",
+  "description": "A fast-cooking ancient grain from the Sahel with a light, couscous-like texture.",
+  "nutrients": [
+   "Iron",
+   "Amino acids",
+   "Fibre"
+  ],
+  "examples": [
+   "Fonio porridge",
+   "Fonio couscous"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "farro",
+  "name": "Farro",
+  "aliases": [
+   "emmer wheat"
+  ],
+  "category": "Grains",
+  "description": "An heirloom wheat with a chewy bite, simmered into soups and salads.",
+  "nutrients": [
+   "Protein",
+   "Fibre",
+   "Zinc"
+  ],
+  "examples": [
+   "Farro salad",
+   "Soups"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "bulgur",
+  "name": "Bulgur",
+  "aliases": [
+   "cracked wheat"
+  ],
+  "category": "Grains",
+  "description": "Parboiled cracked wheat that rehydrates in minutes, the heart of tabbouleh.",
+  "nutrients": [
+   "Fibre",
+   "Protein",
+   "Manganese"
+  ],
+  "examples": [
+   "Tabbouleh",
+   "Kisir"
+  ],
+  "origin": "Middle East",
+  "image": null
+ },
+ {
+  "id": "sweet-potato",
+  "name": "Sweet Potato",
+  "aliases": [
+   "yam (US usage)"
+  ],
+  "category": "Tubers",
+  "description": "A sweet-fleshed tuber baked, fried or boiled, orange and white varieties alike.",
+  "nutrients": [
+   "Vitamin A",
+   "Fibre",
+   "Potassium"
+  ],
+  "examples": [
+   "Baked sweet potato",
+   "Sweet potato fries",
+   "Porridge"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "taro",
+  "name": "Taro",
+  "aliases": [
+   "cocoyam (caribbean usage)",
+   "ekwang"
+  ],
+  "category": "Tubers",
+  "description": "A starchy corm with purple-flecked flesh, boiled, mashed or in soups.",
+  "nutrients": [
+   "Carbohydrates",
+   "Potassium",
+   "Vitamin E"
+  ],
+  "examples": [
+   "Pounded taro",
+   "Taro chips",
+   "Ekwang"
+  ],
+  "origin": "Southeast Asia",
+  "image": null
+ },
+ {
+  "id": "cocoyam",
+  "name": "Cocoyam",
+  "aliases": [
+   "eddoe",
+   "ewedu root usage"
+  ],
+  "category": "Tubers",
+  "description": "A smaller corm used in oha and bitter-leaf soups and pounded with yam.",
+  "nutrients": [
+   "Carbohydrates",
+   "Potassium",
+   "Vitamin C"
+  ],
+  "examples": [
+   "Oha soup",
+   "Cocoyam porridge"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "jicama",
+  "name": "Jicama",
+  "aliases": [
+   "yam bean"
+  ],
+  "category": "Tubers",
+  "description": "A crisp, apple-sweet tuber eaten raw with lime and chili or stir-fried.",
+  "nutrients": [
+   "Fibre",
+   "Vitamin C"
+  ],
+  "examples": [
+   "Raw with lime and chili",
+   "Salads"
+  ],
+  "origin": "Mexico",
+  "image": null
+ },
+ {
+  "id": "turnip",
+  "name": "Turnip",
+  "aliases": [
+   "swede (yellow variety)"
+  ],
+  "category": "Tubers",
+  "description": "A peppery white root roasted, mashed or added to stews.",
+  "nutrients": [
+   "Vitamin C",
+   "Fibre"
+  ],
+  "examples": [
+   "Mashed turnip",
+   "Stews"
+  ],
+  "origin": "Europe",
+  "image": null
+ },
+ {
+  "id": "parsnip",
+  "name": "Parsnip",
+  "aliases": [],
+  "category": "Tubers",
+  "description": "A pale sweet root that caramelizes well when roasted.",
+  "nutrients": [
+   "Fibre",
+   "Folate",
+   "Vitamin C"
+  ],
+  "examples": [
+   "Roast parsnip",
+   "Soups"
+  ],
+  "origin": "Europe",
+  "image": null
+ },
+ {
+  "id": "radish",
+  "name": "Radish",
+  "aliases": [
+   "daikon"
+  ],
+  "category": "Tubers",
+  "description": "A peppery root eaten raw in salads or pickled, from tiny red to daikon.",
+  "nutrients": [
+   "Vitamin C",
+   "Fibre"
+  ],
+  "examples": [
+   "Salads",
+   "Pickles"
+  ],
+  "origin": "Asia",
+  "image": null
+ },
+ {
+  "id": "jerusalem-artichoke",
+  "name": "Jerusalem Artichoke",
+  "aliases": [
+   "sunchoke"
+  ],
+  "category": "Tubers",
+  "description": "A knobby sunflower root with a nutty, artichoke-like flavour.",
+  "nutrients": [
+   "Inulin fibre",
+   "Iron",
+   "Potassium"
+  ],
+  "examples": [
+   "Roasted sunchokes",
+   "Soup"
+  ],
+  "origin": "North America",
+  "image": null
+ },
+ {
+  "id": "lotus-root",
+  "name": "Lotus Root",
+  "aliases": [
+   "renkon"
+  ],
+  "category": "Tubers",
+  "description": "A crisp underwater root with lacework holes, sliced into stir-fries and soups.",
+  "nutrients": [
+   "Fibre",
+   "Vitamin C",
+   "Copper"
+  ],
+  "examples": [
+   "Stir-fries",
+   "Lotus root soup"
+  ],
+  "origin": "Asia",
+  "image": null
+ },
+ {
+  "id": "arrowroot",
+  "name": "Arrowroot",
+  "aliases": [],
+  "category": "Tubers",
+  "description": "A easily digested starch extracted as a fine, clear thickening powder.",
+  "nutrients": [
+   "Starch",
+   "Folate"
+  ],
+  "examples": [
+   "Thickening sauces",
+   "Biscuits"
+  ],
+  "origin": "Caribbean",
+  "image": null
+ },
+ {
+  "id": "chickpeas",
+  "name": "Chickpeas",
+  "aliases": [
+   "garbanzo beans",
+   "chana"
+  ],
+  "category": "Legumes",
+  "description": "Round nutty pulses behind hummus, falafel and chana masala.",
+  "nutrients": [
+   "Protein",
+   "Fibre",
+   "Folate"
+  ],
+  "examples": [
+   "Hummus",
+   "Falafel",
+   "Chana masala"
+  ],
+  "origin": "Middle East",
+  "image": null
+ },
+ {
+  "id": "black-eyed-peas",
+  "name": "Black-eyed Peas",
+  "aliases": [
+   "cowpeas",
+   "black-eyed beans"
+  ],
+  "category": "Legumes",
+  "description": "Cream-skinned peas central to akara, moin-moin and Hoppin' John.",
+  "nutrients": [
+   "Protein",
+   "Folate",
+   "Potassium"
+  ],
+  "examples": [
+   "Akara",
+   "Moin-moin",
+   "Hoppin' John"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "pigeon-peas",
+  "name": "Pigeon Peas",
+  "aliases": [
+   "toor dal",
+   "gungo peas"
+  ],
+  "category": "Legumes",
+  "description": "Durable pulses cooked into dals and Caribbean rice-and-peas.",
+  "nutrients": [
+   "Protein",
+   "Fibre",
+   "Iron"
+  ],
+  "examples": [
+   "Toor dal",
+   "Rice and peas"
+  ],
+  "origin": "South Asia",
+  "image": null
+ },
+ {
+  "id": "soybeans",
+  "name": "Soybeans",
+  "aliases": [
+   "edamame"
+  ],
+  "category": "Legumes",
+  "description": "The world's protein workhorse, turned into tofu, soy milk and edamame.",
+  "nutrients": [
+   "Complete protein",
+   "Iron",
+   "Calcium"
+  ],
+  "examples": [
+   "Tofu",
+   "Soy milk",
+   "Edamame"
+  ],
+  "origin": "East Asia",
+  "image": null
+ },
+ {
+  "id": "green-peas",
+  "name": "Green Peas",
+  "aliases": [
+   "garden peas"
+  ],
+  "category": "Legumes",
+  "description": "Sweet garden peas eaten fresh, frozen or dried and split.",
+  "nutrients": [
+   "Protein",
+   "Vitamin K",
+   "Fibre"
+  ],
+  "examples": [
+   "Pea soup",
+   "Fried rice",
+   "Mashed peas"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "kidney-beans",
+  "name": "Kidney Beans",
+  "aliases": [
+   "rajma"
+  ],
+  "category": "Legumes",
+  "description": "Dark red beans that anchor chili con carne and rajma.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Folate"
+  ],
+  "examples": [
+   "Chili con carne",
+   "Rajma",
+   "Salads"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "black-beans",
+  "name": "Black Beans",
+  "aliases": [
+   "frijoles negros"
+  ],
+  "category": "Legumes",
+  "description": "Small dark beans staple across Latin America and Cuba's moros.",
+  "nutrients": [
+   "Protein",
+   "Fibre",
+   "Magnesium"
+  ],
+  "examples": [
+   "Moros y cristianos",
+   "Black bean soup",
+   "Burritos"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "fava-beans",
+  "name": "Fava Beans",
+  "aliases": [
+   "broad beans"
+  ],
+  "category": "Legumes",
+  "description": "Broad beans eaten fresh or dried, mashed into ful medames.",
+  "nutrients": [
+   "Protein",
+   "Folate",
+   "Iron"
+  ],
+  "examples": [
+   "Ful medames",
+   "Fava puree"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "mung-beans",
+  "name": "Mung Beans",
+  "aliases": [
+   "moong dal",
+   "bean sprouts"
+  ],
+  "category": "Legumes",
+  "description": "Small green pulses sprouted for salads or split into moong dal.",
+  "nutrients": [
+   "Protein",
+   "Folate",
+   "Potassium"
+  ],
+  "examples": [
+   "Moong dal",
+   "Sprouted salad",
+   "Bean threads"
+  ],
+  "origin": "India / Southeast Asia",
+  "image": null
+ },
+ {
+  "id": "bambara-groundnut",
+  "name": "Bambara Groundnut",
+  "aliases": [
+   "okpa",
+   "nyem nyem"
+  ],
+  "category": "Legumes",
+  "description": "A hardy underground pulse boiled or roasted and ground into okpa flour.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Fibre"
+  ],
+  "examples": [
+   "Okpa",
+   "Roasted groundnut substitute"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "pork",
+  "name": "Pork",
+  "aliases": [
+   "bacon",
+   "ham"
+  ],
+  "category": "Proteins",
+  "description": "Pig meat eaten fresh or cured into bacon and ham.",
+  "nutrients": [
+   "Protein",
+   "Thiamine",
+   "Zinc"
+  ],
+  "examples": [
+   "Roast pork",
+   "Bacon",
+   "Pork stew"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "lamb",
+  "name": "Lamb",
+  "aliases": [
+   "mutton (older animal)"
+  ],
+  "category": "Proteins",
+  "description": "Young sheep meat central to Mediterranean and Middle Eastern grills.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Lamb chops",
+   "Kebabs",
+   "Slow-roasted shoulder"
+  ],
+  "origin": "Middle East / Central Asia",
+  "image": null
+ },
+ {
+  "id": "goat",
+  "name": "Goat",
+  "aliases": [
+   "asun",
+   "chevon"
+  ],
+  "category": "Proteins",
+  "description": "Lean red meat staple across Africa, the Caribbean and South Asia.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Potassium"
+  ],
+  "examples": [
+   "Peppered goat meat",
+   "Asun",
+   "Goat curry"
+  ],
+  "origin": "Africa / South Asia",
+  "image": null
+ },
+ {
+  "id": "turkey",
+  "name": "Turkey",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Large poultry bird roasted whole for feasts or eaten as lean mince.",
+  "nutrients": [
+   "Protein",
+   "Niacin",
+   "Selenium"
+  ],
+  "examples": [
+   "Roast turkey",
+   "Turkey mince"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "duck",
+  "name": "Duck",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Fatty-flavoured poultry roasted crisp or braised in Chinese cuisine.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "B vitamins"
+  ],
+  "examples": [
+   "Peking duck",
+   "Duck confit",
+   "Duck stew"
+  ],
+  "origin": "Asia / Europe",
+  "image": null
+ },
+ {
+  "id": "shrimp",
+  "name": "Shrimp",
+  "aliases": [
+   "prawns"
+  ],
+  "category": "Proteins",
+  "description": "Small shellfish that cook in minutes, stir-fried, grilled or in stock.",
+  "nutrients": [
+   "Protein",
+   "Iodine",
+   "Selenium"
+  ],
+  "examples": [
+   "Prawn stir-fry",
+   "Shrimp paste",
+   "Grilled prawns"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "crab",
+  "name": "Crab",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Sweet clawed shellfish picked for cakes, curries and crab soup.",
+  "nutrients": [
+   "Protein",
+   "Zinc",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Crab cakes",
+   "Crab soup",
+   "Isi ewu-style crab pepper soup"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "lobster",
+  "name": "Lobster",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Premium shellfish eaten boiled or grilled with drawn butter.",
+  "nutrients": [
+   "Protein",
+   "Copper",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Boiled lobster",
+   "Lobster roll"
+  ],
+  "origin": "Atlantic coasts",
+  "image": null
+ },
+ {
+  "id": "mussels",
+  "name": "Mussels",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Blue-black shellfish steamed open in wine, garlic or coconut broth.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Moules mariniere",
+   "Steamed mussels"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "oysters",
+  "name": "Oysters",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Briny shellfish eaten raw on ice or cooked in stews.",
+  "nutrients": [
+   "Zinc",
+   "Vitamin B12",
+   "Iron"
+  ],
+  "examples": [
+   "Raw oysters",
+   "Oyster stew"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "clams",
+  "name": "Clams",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Burrowing shellfish for chowders, pasta and steamed platters.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Clam chowder",
+   "Spaghetti alle vongole"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "squid",
+  "name": "Squid",
+  "aliases": [
+   "calamari"
+  ],
+  "category": "Proteins",
+  "description": "Ten-armed mollusc quickly seared into calamari or simmered in ink stews.",
+  "nutrients": [
+   "Protein",
+   "Copper",
+   "Selenium"
+  ],
+  "examples": [
+   "Calamari",
+   "Squid ink pasta"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "octopus",
+  "name": "Octopus",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Eight-armed mollusc slow-tenderized for grills and salads.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Grilled octopus",
+   "Takoyaki"
+  ],
+  "origin": "Mediterranean / Asia",
+  "image": null
+ },
+ {
+  "id": "salmon",
+  "name": "Salmon",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Orange-fleshed oily fish baked, smoked or eaten raw in sushi.",
+  "nutrients": [
+   "Omega-3",
+   "Protein",
+   "Vitamin D"
+  ],
+  "examples": [
+   "Grilled salmon",
+   "Smoked salmon",
+   "Salmon sushi"
+  ],
+  "origin": "North Atlantic / Pacific",
+  "image": null
+ },
+ {
+  "id": "tuna",
+  "name": "Tuna",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Large fast-swimming fish eaten fresh as steaks or canned.",
+  "nutrients": [
+   "Protein",
+   "Omega-3",
+   "Niacin"
+  ],
+  "examples": [
+   "Seared tuna steak",
+   "Tuna sandwich"
+  ],
+  "origin": "Global oceans",
+  "image": null
+ },
+ {
+  "id": "sardines",
+  "name": "Sardines",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Small oily fish canned in tomato or oil, bones and all.",
+  "nutrients": [
+   "Omega-3",
+   "Calcium",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Sardines in tomato",
+   "Sardine toast"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "mackerel",
+  "name": "Mackerel",
+  "aliases": [
+   "titus fish",
+   "titus"
+  ],
+  "category": "Proteins",
+  "description": "Striped oily fish grilled, smoked or fried whole.",
+  "nutrients": [
+   "Omega-3",
+   "Protein",
+   "Vitamin D"
+  ],
+  "examples": [
+   "Grilled mackerel",
+   "Titus in tomato stew"
+  ],
+  "origin": "Atlantic",
+  "image": null
+ },
+ {
+  "id": "tilapia",
+  "name": "Tilapia",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Mild freshwater fish farmed worldwide, grilled or fried whole.",
+  "nutrients": [
+   "Protein",
+   "Selenium",
+   "Niacin"
+  ],
+  "examples": [
+   "Grilled tilapia",
+   "Fried fish"
+  ],
+  "origin": "Africa",
+  "image": null
+ },
+ {
+  "id": "catfish",
+  "name": "Catfish",
+  "aliases": [
+   "point and kill"
+  ],
+  "category": "Proteins",
+  "description": "Whiskered freshwater fish, a favourite in West African pepper soup.",
+  "nutrients": [
+   "Protein",
+   "Vitamin B12",
+   "Selenium"
+  ],
+  "examples": [
+   "Catfish pepper soup",
+   "Fried catfish"
+  ],
+  "origin": "Global freshwaters",
+  "image": null
+ },
+ {
+  "id": "cod",
+  "name": "Cod",
+  "aliases": [
+   "bacalao",
+   "stockfish (dried)"
+  ],
+  "category": "Proteins",
+  "description": "Flaky white fish behind fish and chips and salt cod dishes.",
+  "nutrients": [
+   "Protein",
+   "Iodine",
+   "Vitamin B12"
+  ],
+  "examples": [
+   "Fish and chips",
+   "Bacalao"
+  ],
+  "origin": "North Atlantic",
+  "image": null
+ },
+ {
+  "id": "stockfish",
+  "name": "Stockfish",
+  "aliases": [
+   "okporoko"
+  ],
+  "category": "Proteins",
+  "description": "Wind-dried unsalted cod, rehydrated for West African soups and stews.",
+  "nutrients": [
+   "Protein",
+   "Concentrated flavour"
+  ],
+  "examples": [
+   "Egusi soup",
+   "Banga soup"
+  ],
+  "origin": "Norway / West Africa",
+  "image": null
+ },
+ {
+  "id": "crayfish",
+  "name": "Crayfish",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Small lobster-like crustaceans, in West Africa dried and ground into seasoning.",
+  "nutrients": [
+   "Protein",
+   "Copper",
+   "Selenium"
+  ],
+  "examples": [
+   "Ground crayfish seasoning",
+   "Pepper soup"
+  ],
+  "origin": "Global freshwaters",
+  "image": null
+ },
+ {
+  "id": "snails",
+  "name": "Snails",
+  "aliases": [
+   "escargot"
+  ],
+  "category": "Proteins",
+  "description": "Land snails, a chewy delicacy in pepper sauce or garlic butter.",
+  "nutrients": [
+   "Protein",
+   "Iron",
+   "Magnesium"
+  ],
+  "examples": [
+   "Peppered snail",
+   "Escargot"
+  ],
+  "origin": "Africa / Europe",
+  "image": null
+ },
+ {
+  "id": "tofu",
+  "name": "Tofu",
+  "aliases": [
+   "bean curd"
+  ],
+  "category": "Proteins",
+  "description": "Soy milk curdled into blocks, fried, braised or blended into desserts.",
+  "nutrients": [
+   "Complete protein",
+   "Calcium (set with calcium)",
+   "Iron"
+  ],
+  "examples": [
+   "Mapo tofu",
+   "Fried tofu",
+   "Tofu scramble"
+  ],
+  "origin": "China",
+  "image": null
+ },
+ {
+  "id": "tempeh",
+  "name": "Tempeh",
+  "aliases": [],
+  "category": "Proteins",
+  "description": "Fermented soybean cake with a nutty bite, sliced and fried.",
+  "nutrients": [
+   "Protein",
+   "Fibre",
+   "Probiotics"
+  ],
+  "examples": [
+   "Fried tempeh",
+   "Tempeh bacon"
+  ],
+  "origin": "Indonesia",
+  "image": null
+ },
+ {
+  "id": "onion",
+  "name": "Onion",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "The allium base of nearly every savoury stew in the world.",
+  "nutrients": [
+   "Vitamin C",
+   "Fibre",
+   "Sulphur compounds"
+  ],
+  "examples": [
+   "Tomato stew base",
+   "Fried onions",
+   "Salads"
+  ],
+  "origin": "Central Asia",
+  "image": null
+ },
+ {
+  "id": "garlic",
+  "name": "Garlic",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "A pungent bulb that perfumes stews, marinades and sauces.",
+  "nutrients": [
+   "Manganese",
+   "Vitamin B6",
+   "Allicin"
+  ],
+  "examples": [
+   "Garlic sauce",
+   "Stews",
+   "Marinades"
+  ],
+  "origin": "Central Asia",
+  "image": null
+ },
+ {
+  "id": "bell-pepper",
+  "name": "Bell Pepper",
+  "aliases": [
+   "tatashe",
+   "capsicum"
+  ],
+  "category": "Vegetables",
+  "description": "Sweet thick-walled peppers, red yellow or green, roasted or in stews.",
+  "nutrients": [
+   "Vitamin C",
+   "Vitamin A",
+   "Fibre"
+  ],
+  "examples": [
+   "Tatashe base",
+   "Stir-fries",
+   "Roasted peppers"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "chili-pepper",
+  "name": "Chili Pepper",
+  "aliases": [
+   "scotch bonnet",
+   "ata rodo",
+   "shombo"
+  ],
+  "category": "Vegetables",
+  "description": "The heat engine of global cooking, from scotch bonnet to bird's eye.",
+  "nutrients": [
+   "Vitamin C",
+   "Capsaicin"
+  ],
+  "examples": [
+   "Pepper soup",
+   "Harissa",
+   "Sambal"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "mushrooms",
+  "name": "Mushrooms",
+  "aliases": [
+   "shiitake"
+  ],
+  "category": "Vegetables",
+  "description": "Fleshy fungi with savoury depth, from button to shiitake.",
+  "nutrients": [
+   "B vitamins",
+   "Selenium",
+   "Copper"
+  ],
+  "examples": [
+   "Stir-fries",
+   "Mushroom sauce",
+   "Gravy"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "broccoli",
+  "name": "Broccoli",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "Green flowering heads steamed, roasted or stir-fried.",
+  "nutrients": [
+   "Vitamin C",
+   "Vitamin K",
+   "Fibre"
+  ],
+  "examples": [
+   "Steamed broccoli",
+   "Roasted broccoli"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "cauliflower",
+  "name": "Cauliflower",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "A pale head that roasts, mashes or rices into low-carb swaps.",
+  "nutrients": [
+   "Vitamin C",
+   "Folate",
+   "Fibre"
+  ],
+  "examples": [
+   "Roasted cauliflower",
+   "Cauliflower rice",
+   "Aloo gobi"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "cabbage",
+  "name": "Cabbage",
+  "aliases": [
+   "sauerkraut"
+  ],
+  "category": "Vegetables",
+  "description": "Layered leaves eaten raw, braised or fermented into sauerkraut.",
+  "nutrients": [
+   "Vitamin C",
+   "Vitamin K",
+   "Fibre"
+  ],
+  "examples": [
+   "Coleslaw",
+   "Sauerkraut",
+   "Cabbage stew"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "kale",
+  "name": "Kale",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "A sturdy leafy green massaged into salads or crisped in the oven.",
+  "nutrients": [
+   "Vitamin K",
+   "Vitamin A",
+   "Calcium"
+  ],
+  "examples": [
+   "Kale salad",
+   "Kale chips"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "lettuce",
+  "name": "Lettuce",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "Crunchy salad leaves from crisp iceberg to buttery gem.",
+  "nutrients": [
+   "Folate",
+   "Vitamin A",
+   "Water"
+  ],
+  "examples": [
+   "Salads",
+   "Burgers",
+   "Lettuce wraps"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "cucumber",
+  "name": "Cucumber",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "Cooling watery gourd sliced raw into salads and raitas.",
+  "nutrients": [
+   "Vitamin K",
+   "Water"
+  ],
+  "examples": [
+   "Salads",
+   "Raita",
+   "Pickles"
+  ],
+  "origin": "South Asia",
+  "image": null
+ },
+ {
+  "id": "zucchini",
+  "name": "Zucchini",
+  "aliases": [
+   "courgette"
+  ],
+  "category": "Vegetables",
+  "description": "Tender summer squash grilled, spiralled into noodles or baked.",
+  "nutrients": [
+   "Vitamin C",
+   "Potassium"
+  ],
+  "examples": [
+   "Zoodles",
+   "Grilled zucchini"
+  ],
+  "origin": "Italy",
+  "image": null
+ },
+ {
+  "id": "eggplant",
+  "name": "Eggplant",
+  "aliases": [
+   "aubergine",
+   "garden egg"
+  ],
+  "category": "Vegetables",
+  "description": "Spongy purple fruit that soaks up oil and smoke in baingan and baba ghanoush.",
+  "nutrients": [
+   "Fibre",
+   "Antioxidants",
+   "Manganese"
+  ],
+  "examples": [
+   "Baba ghanoush",
+   "Aubergine curry",
+   "Garden egg with groundnut"
+  ],
+  "origin": "South Asia",
+  "image": null
+ },
+ {
+  "id": "pumpkin",
+  "name": "Pumpkin",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "Sweet-fleshed squash cooked into porridge, pies and soups.",
+  "nutrients": [
+   "Vitamin A",
+   "Fibre",
+   "Potassium"
+  ],
+  "examples": [
+   "Pumpkin porridge",
+   "Pumpkin soup",
+   "Pumpkin pie"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "butternut-squash",
+  "name": "Butternut Squash",
+  "aliases": [
+   "squash"
+  ],
+  "category": "Vegetables",
+  "description": "Sweet orange winter squash for roasting and silky soups.",
+  "nutrients": [
+   "Vitamin A",
+   "Vitamin C",
+   "Fibre"
+  ],
+  "examples": [
+   "Butternut soup",
+   "Roasted squash"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "green-beans",
+  "name": "Green Beans",
+  "aliases": [
+   "string beans"
+  ],
+  "category": "Vegetables",
+  "description": "Podded snap beans steamed, stir-fried or baked into casseroles.",
+  "nutrients": [
+   "Vitamin K",
+   "Fibre",
+   "Folate"
+  ],
+  "examples": [
+   "Stir-fry",
+   "Green bean casserole"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "leek",
+  "name": "Leek",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "A mild onion cousin braised whole or into vichyssoise.",
+  "nutrients": [
+   "Vitamin K",
+   "Folate",
+   "Manganese"
+  ],
+  "examples": [
+   "Potato-leek soup",
+   "Braised leeks"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "celery",
+  "name": "Celery",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "Crunchy stalks for mirepoix, stocks and raw snacking.",
+  "nutrients": [
+   "Vitamin K",
+   "Fibre"
+  ],
+  "examples": [
+   "Mirepoix",
+   "Stocks",
+   "Ants on a log"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "asparagus",
+  "name": "Asparagus",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "Spring spears roasted or griddled with lemon and butter.",
+  "nutrients": [
+   "Folate",
+   "Vitamin K",
+   "Fibre"
+  ],
+  "examples": [
+   "Roasted asparagus",
+   "Asparagus soup"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "artichoke",
+  "name": "Artichoke",
+  "aliases": [],
+  "category": "Vegetables",
+  "description": "A thistle whose fleshy leaves are pulled through dips and sauces.",
+  "nutrients": [
+   "Fibre",
+   "Folate",
+   "Magnesium"
+  ],
+  "examples": [
+   "Steamed artichoke",
+   "Artichoke hearts"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "beetroot",
+  "name": "Beetroot",
+  "aliases": [
+   "beets",
+   "borscht"
+  ],
+  "category": "Vegetables",
+  "description": "Sweet ruby roots roasted, pickled or grated into salads.",
+  "nutrients": [
+   "Folate",
+   "Nitrates",
+   "Potassium"
+  ],
+  "examples": [
+   "Roasted beetroot",
+   "Borscht",
+   "Beet salad"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "ugu",
+  "name": "Ugu",
+  "aliases": [
+   "fluted pumpkin leaves"
+  ],
+  "category": "Vegetables",
+  "description": "Fluted pumpkin leaves, shredded into soups and stews across Nigeria.",
+  "nutrients": [
+   "Iron",
+   "Vitamin A",
+   "Calcium"
+  ],
+  "examples": [
+   "Egusi soup",
+   "Ugu soup"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "bitter-leaf",
+  "name": "Bitter Leaf",
+  "aliases": [
+   "onugbu"
+  ],
+  "category": "Vegetables",
+  "description": "Vernonia leaves washed of bitterness for the classic Eastern Nigerian soup.",
+  "nutrients": [
+   "Antioxidants",
+   "Vitamin C"
+  ],
+  "examples": [
+   "Bitter leaf soup (ofe onugbu)"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "waterleaf",
+  "name": "Waterleaf",
+  "aliases": [
+   "nile cabbage"
+  ],
+  "category": "Vegetables",
+  "description": "A juicy Nile cabbage green that melts into soups as natural stock.",
+  "nutrients": [
+   "Vitamin C",
+   "Calcium",
+   "Iron"
+  ],
+  "examples": [
+   "Afang soup",
+   "Edikang ikong"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "ewedu",
+  "name": "Ewedu",
+  "aliases": [
+   "jute leaves"
+  ],
+  "category": "Vegetables",
+  "description": "Jute leaves blended slippery with potash for Yoruba ewedu soup.",
+  "nutrients": [
+   "Calcium",
+   "Iron",
+   "Fibre"
+  ],
+  "examples": [
+   "Ewedu soup",
+   "With gbegiri and amala"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "banana",
+  "name": "Banana",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Sweet soft fruit eaten fresh or baked into bread and blended into smoothies.",
+  "nutrients": [
+   "Potassium",
+   "Vitamin B6",
+   "Fibre"
+  ],
+  "examples": [
+   "Banana bread",
+   "Smoothies",
+   "Bananas foster"
+  ],
+  "origin": "Southeast Asia",
+  "image": null
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Crisp orchard fruit eaten raw or baked into crumbles and pies.",
+  "nutrients": [
+   "Fibre",
+   "Vitamin C",
+   "Pectin"
+  ],
+  "examples": [
+   "Apple pie",
+   "Baked apple",
+   "Cider"
+  ],
+  "origin": "Central Asia",
+  "image": null
+ },
+ {
+  "id": "pear",
+  "name": "Pear",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Buttery sweet fruit with a grainy texture, poached or eaten ripe.",
+  "nutrients": [
+   "Fibre",
+   "Vitamin C",
+   "Copper"
+  ],
+  "examples": [
+   "Poached pears",
+   "Fresh pear"
+  ],
+  "origin": "Europe / Asia",
+  "image": null
+ },
+ {
+  "id": "grapes",
+  "name": "Grapes",
+  "aliases": [
+   "raisins"
+  ],
+  "category": "Fruits",
+  "description": "Juicy berries eaten fresh, dried into raisins, or fermented into wine.",
+  "nutrients": [
+   "Vitamin C",
+   "Antioxidants",
+   "Water"
+  ],
+  "examples": [
+   "Fresh grapes",
+   "Raisins",
+   "Wine"
+  ],
+  "origin": "Caucasus",
+  "image": null
+ },
+ {
+  "id": "watermelon",
+  "name": "Watermelon",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "A giant hydrating melon with sweet red flesh and black seeds.",
+  "nutrients": [
+   "Vitamin A",
+   "Lycopene",
+   "Water"
+  ],
+  "examples": [
+   "Fresh slices",
+   "Juice"
+  ],
+  "origin": "Africa",
+  "image": null
+ },
+ {
+  "id": "pineapple",
+  "name": "Pineapple",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Tangy tropical fruit eaten fresh, grilled or juiced.",
+  "nutrients": [
+   "Vitamin C",
+   "Manganese",
+   "Bromelain"
+  ],
+  "examples": [
+   "Fresh pineapple",
+   "Grilled pineapple",
+   "Pineapple juice"
+  ],
+  "origin": "South America",
+  "image": null
+ },
+ {
+  "id": "papaya",
+  "name": "Papaya",
+  "aliases": [
+   "pawpaw"
+  ],
+  "category": "Fruits",
+  "description": "Melon-soft orange fruit eaten with lime or in fruit salads.",
+  "nutrients": [
+   "Vitamin C",
+   "Vitamin A",
+   "Papain"
+  ],
+  "examples": [
+   "Pawpaw with lime",
+   "Fruit salad"
+  ],
+  "origin": "Central America",
+  "image": null
+ },
+ {
+  "id": "guava",
+  "name": "Guava",
+  "aliases": [
+   "gova"
+  ],
+  "category": "Fruits",
+  "description": "Fragrant pink or white fruit eaten fresh, juiced or in pastes.",
+  "nutrients": [
+   "Vitamin C",
+   "Fibre",
+   "Lycopene"
+  ],
+  "examples": [
+   "Fresh guava",
+   "Guava juice",
+   "Guava paste"
+  ],
+  "origin": "Central America",
+  "image": null
+ },
+ {
+  "id": "avocado",
+  "name": "Avocado",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Creamy green fruit mashed on toast or sliced into salads.",
+  "nutrients": [
+   "Healthy fats",
+   "Fibre",
+   "Potassium"
+  ],
+  "examples": [
+   "Avocado toast",
+   "Guacamole",
+   "Salads"
+  ],
+  "origin": "Mesoamerica",
+  "image": null
+ },
+ {
+  "id": "strawberry",
+  "name": "Strawberry",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Sweet red berries eaten fresh, in jams and with cream.",
+  "nutrients": [
+   "Vitamin C",
+   "Manganese",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Strawberries and cream",
+   "Jam",
+   "Smoothies"
+  ],
+  "origin": "Europe",
+  "image": null
+ },
+ {
+  "id": "blueberry",
+  "name": "Blueberry",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Small antioxidant-rich berries for muffins, pancakes and snacking.",
+  "nutrients": [
+   "Antioxidants",
+   "Vitamin K",
+   "Manganese"
+  ],
+  "examples": [
+   "Blueberry muffins",
+   "Pancakes",
+   "Smoothies"
+  ],
+  "origin": "North America",
+  "image": null
+ },
+ {
+  "id": "cherry",
+  "name": "Cherry",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Stemmed stone fruit, sweet for eating and sour for pies.",
+  "nutrients": [
+   "Vitamin C",
+   "Antioxidants",
+   "Potassium"
+  ],
+  "examples": [
+   "Fresh cherries",
+   "Cherry pie"
+  ],
+  "origin": "Europe / Asia",
+  "image": null
+ },
+ {
+  "id": "peach",
+  "name": "Peach",
+  "aliases": [
+   "nectarine (smooth variety)"
+  ],
+  "category": "Fruits",
+  "description": "Fuzzy summer stone fruit eaten ripe over the sink or baked into cobblers.",
+  "nutrients": [
+   "Vitamin A",
+   "Vitamin C",
+   "Fibre"
+  ],
+  "examples": [
+   "Peach cobbler",
+   "Fresh peaches"
+  ],
+  "origin": "China",
+  "image": null
+ },
+ {
+  "id": "plum",
+  "name": "Plum",
+  "aliases": [
+   "prunes"
+  ],
+  "category": "Fruits",
+  "description": "Juicy stone fruit eaten fresh or dried into prunes.",
+  "nutrients": [
+   "Vitamin C",
+   "Fibre",
+   "Sorbitol"
+  ],
+  "examples": [
+   "Fresh plums",
+   "Prunes"
+  ],
+  "origin": "Asia",
+  "image": null
+ },
+ {
+  "id": "apricot",
+  "name": "Apricot",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Golden stone fruit eaten fresh or dried for snacking and tagines.",
+  "nutrients": [
+   "Vitamin A",
+   "Fibre",
+   "Iron"
+  ],
+  "examples": [
+   "Dried apricots",
+   "Tagines",
+   "Jams"
+  ],
+  "origin": "Central Asia",
+  "image": null
+ },
+ {
+  "id": "pomegranate",
+  "name": "Pomegranate",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Leathery fruit packed with jewel-like juice seeds.",
+  "nutrients": [
+   "Antioxidants",
+   "Vitamin C",
+   "Potassium"
+  ],
+  "examples": [
+   "Fresh seeds",
+   "Juice",
+   "Salad topping"
+  ],
+  "origin": "Middle East",
+  "image": null
+ },
+ {
+  "id": "coconut",
+  "name": "Coconut",
+  "aliases": [
+   "coconut water",
+   "coconut milk"
+  ],
+  "category": "Fruits",
+  "description": "A palm fruit whose water, milk and flesh season the tropics' cooking.",
+  "nutrients": [
+   "Manganese (flesh)",
+   "Electrolytes (water)",
+   "Healthy fats"
+  ],
+  "examples": [
+   "Coconut rice",
+   "Coconut milk curries",
+   "Fresh coconut water"
+  ],
+  "origin": "Southeast Asia / Pacific",
+  "image": null
+ },
+ {
+  "id": "dates",
+  "name": "Dates",
+  "aliases": [
+   "dabino"
+  ],
+  "category": "Fruits",
+  "description": "Sweet dried palm fruit, eaten whole or broken into Ramadan fasts.",
+  "nutrients": [
+   "Fibre",
+   "Potassium",
+   "Natural sugars"
+  ],
+  "examples": [
+   "Eaten with milk",
+   "Date syrup",
+   "Stuffed dates"
+  ],
+  "origin": "Middle East",
+  "image": null
+ },
+ {
+  "id": "figs",
+  "name": "Figs",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Honey-sweet syconium fruits eaten fresh or dried.",
+  "nutrients": [
+   "Fibre",
+   "Calcium",
+   "Potassium"
+  ],
+  "examples": [
+   "Fresh figs",
+   "Fig jam",
+   "Dried figs"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "soursop",
+  "name": "Soursop",
+  "aliases": [
+   "graviola",
+   "shawa-shop"
+  ],
+  "category": "Fruits",
+  "description": "Spiky green fruit with creamy white custard flesh for juices and ice cream.",
+  "nutrients": [
+   "Vitamin C",
+   "Fibre"
+  ],
+  "examples": [
+   "Soursop juice",
+   "Ice cream"
+  ],
+  "origin": "Caribbean / South America",
+  "image": null
+ },
+ {
+  "id": "passion-fruit",
+  "name": "Passion Fruit",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Wrinkled purple shell holding tart perfumed pulp for drinks and desserts.",
+  "nutrients": [
+   "Vitamin C",
+   "Fibre"
+  ],
+  "examples": [
+   "Juice",
+   "Cocktails",
+   "Pavlova topping"
+  ],
+  "origin": "South America",
+  "image": null
+ },
+ {
+  "id": "tamarind",
+  "name": "Tamarind",
+  "aliases": [
+   "tsamiya"
+  ],
+  "category": "Fruits",
+  "description": "Sour pod pulp that sharpens chutneys, suya dips and pad thai.",
+  "nutrients": [
+   "B vitamins",
+   "Tartaric acid"
+  ],
+  "examples": [
+   "Tamarind chutney",
+   "Suya dip",
+   "Pad thai"
+  ],
+  "origin": "Africa",
+  "image": null
+ },
+ {
+  "id": "african-star-apple",
+  "name": "African Star Apple",
+  "aliases": [
+   "agbalumo",
+   "udara"
+  ],
+  "category": "Fruits",
+  "description": "Seasonal fruit with tart-sweet pulp sucked around the seeds.",
+  "nutrients": [
+   "Vitamin C",
+   "Calcium"
+  ],
+  "examples": [
+   "Eaten fresh"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "lemon",
+  "name": "Lemon",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Sharp citrus for dressing, drinks and brightening savoury dishes.",
+  "nutrients": [
+   "Vitamin C",
+   "Citric acid"
+  ],
+  "examples": [
+   "Lemonade",
+   "Lemon dressing",
+   "Tea"
+  ],
+  "origin": "Asia",
+  "image": null
+ },
+ {
+  "id": "lime",
+  "name": "Lime",
+  "aliases": [],
+  "category": "Fruits",
+  "description": "Smaller sharper citrus squeezed over grilled fish, peppers and drinks.",
+  "nutrients": [
+   "Vitamin C",
+   "Citric acid"
+  ],
+  "examples": [
+   "Lime on grilled fish",
+   "Chapman cocktail",
+   "Limeade"
+  ],
+  "origin": "Southeast Asia",
+  "image": null
+ },
+ {
+  "id": "butter",
+  "name": "Butter",
+  "aliases": [],
+  "category": "Dairy",
+  "description": "Churned cream that fries, bakes and enriches everything from toast to sauces.",
+  "nutrients": [
+   "Fat",
+   "Vitamin A"
+  ],
+  "examples": [
+   "Toast",
+   "Baking",
+   "Beurre blanc"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "ghee",
+  "name": "Ghee",
+  "aliases": [
+   "clarified butter"
+  ],
+  "category": "Dairy",
+  "description": "Clarified butter with the milk solids cooked off, good at high heat.",
+  "nutrients": [
+   "Fat",
+   "Vitamin A"
+  ],
+  "examples": [
+   "Biryani",
+   "Dals",
+   "Frying"
+  ],
+  "origin": "South Asia",
+  "image": null
+ },
+ {
+  "id": "kefir",
+  "name": "Kefir",
+  "aliases": [],
+  "category": "Dairy",
+  "description": "Tangy fermented milk drink with more live cultures than yoghurt.",
+  "nutrients": [
+   "Probiotics",
+   "Protein",
+   "Calcium"
+  ],
+  "examples": [
+   "Drunk plain",
+   "Smoothies"
+  ],
+  "origin": "Caucasus",
+  "image": null
+ },
+ {
+  "id": "cream",
+  "name": "Cream",
+  "aliases": [
+   "heavy cream",
+   "double cream"
+  ],
+  "category": "Dairy",
+  "description": "The fat skimmed from milk, whipped for desserts or poured into sauces.",
+  "nutrients": [
+   "Fat",
+   "Vitamin A"
+  ],
+  "examples": [
+   "Whipped cream",
+   "Pasta sauces",
+   "Ice cream"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "condensed-milk",
+  "name": "Condensed Milk",
+  "aliases": [
+   "milkmaid"
+  ],
+  "category": "Dairy",
+  "description": "Sugar-thickened milk that sweetens coffee, cakes and homemade ice cream.",
+  "nutrients": [
+   "Calcium",
+   "Sugar",
+   "Energy"
+  ],
+  "examples": [
+   "Milo coffee",
+   "Ice cream",
+   "Baking"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "olive-oil",
+  "name": "Olive Oil",
+  "aliases": [
+   "extra virgin olive oil"
+  ],
+  "category": "Fats & Oils",
+  "description": "Cold-pressed fruit oil, extra-virgin for dressings and lighter ones for cooking.",
+  "nutrients": [
+   "Monounsaturated fat",
+   "Vitamin E",
+   "Polyphenols"
+  ],
+  "examples": [
+   "Salad dressing",
+   "Dipping bread",
+   "Sautéing"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "coconut-oil",
+  "name": "Coconut Oil",
+  "aliases": [],
+  "category": "Fats & Oils",
+  "description": "Solid-at-room-temperature oil for baking, frying and tropical dishes.",
+  "nutrients": [
+   "Saturated fat",
+   "MCTs"
+  ],
+  "examples": [
+   "Baking",
+   "Frying",
+   "Coconut rice"
+  ],
+  "origin": "Tropics",
+  "image": null
+ },
+ {
+  "id": "sesame-oil",
+  "name": "Sesame Oil",
+  "aliases": [],
+  "category": "Fats & Oils",
+  "description": "Fragrant toasted oil that finishes stir-fries, noodles and dips.",
+  "nutrients": [
+   "Healthy fats",
+   "Vitamin E"
+  ],
+  "examples": [
+   "Stir-fries",
+   "Noodles",
+   "Dressings"
+  ],
+  "origin": "East Asia",
+  "image": null
+ },
+ {
+  "id": "avocado-oil",
+  "name": "Avocado Oil",
+  "aliases": [],
+  "category": "Fats & Oils",
+  "description": "Mild high-smoke-point oil pressed from avocado flesh.",
+  "nutrients": [
+   "Monounsaturated fat",
+   "Vitamin E"
+  ],
+  "examples": [
+   "High-heat frying",
+   "Salad dressing"
+  ],
+  "origin": "Mesoamerica",
+  "image": null
+ },
+ {
+  "id": "shea-butter",
+  "name": "Shea Butter",
+  "aliases": [
+   "karite"
+  ],
+  "category": "Fats & Oils",
+  "description": "Karité nut fat, food-grade in some Sahel cooking and famous in skin care.",
+  "nutrients": [
+   "Stearic acid",
+   "Oleic acid"
+  ],
+  "examples": [
+   "Traditional cooking (Sahel)",
+   "Skin care"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "almonds",
+  "name": "Almonds",
+  "aliases": [],
+  "category": "Nuts & Seeds",
+  "description": "Sweet oval nuts eaten raw, toasted, or as milk and flour.",
+  "nutrients": [
+   "Vitamin E",
+   "Magnesium",
+   "Healthy fats"
+  ],
+  "examples": [
+   "Roasted almonds",
+   "Almond milk",
+   "Almond flour baking"
+  ],
+  "origin": "Middle East",
+  "image": null
+ },
+ {
+  "id": "walnuts",
+  "name": "Walnuts",
+  "aliases": [],
+  "category": "Nuts & Seeds",
+  "description": "Wrinkled brain-shaped nuts with bitter skin and rich oil.",
+  "nutrients": [
+   "Omega-3 (ALA)",
+   "Copper",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Baking",
+   "Salads",
+   "Snacking"
+  ],
+  "origin": "Persia",
+  "image": null
+ },
+ {
+  "id": "pistachios",
+  "name": "Pistachios",
+  "aliases": [],
+  "category": "Nuts & Seeds",
+  "description": "Green nuts in split shells, the soul of baklava and gelato.",
+  "nutrients": [
+   "Protein",
+   "Vitamin B6",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Baklava",
+   "Roasted pistachios",
+   "Ice cream"
+  ],
+  "origin": "Middle East",
+  "image": null
+ },
+ {
+  "id": "sesame-seeds",
+  "name": "Sesame Seeds",
+  "aliases": [
+   "benne seeds",
+   "tahini"
+  ],
+  "category": "Nuts & Seeds",
+  "description": "Tiny nutty seeds pressed for oil or baked onto breads.",
+  "nutrients": [
+   "Calcium",
+   "Healthy fats",
+   "Lignans"
+  ],
+  "examples": [
+   "Buns and bagels",
+   "Tahini",
+   "Sesame brittle"
+  ],
+  "origin": "Africa / India",
+  "image": null
+ },
+ {
+  "id": "flaxseeds",
+  "name": "Flaxseeds",
+  "aliases": [
+   "linseeds"
+  ],
+  "category": "Nuts & Seeds",
+  "description": "Omega-3-rich seeds best ground, stirred into oats or used as egg substitute.",
+  "nutrients": [
+   "Omega-3 (ALA)",
+   "Lignans",
+   "Fibre"
+  ],
+  "examples": [
+   "Ground in porridge",
+   "Egg substitute"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "chia-seeds",
+  "name": "Chia Seeds",
+  "aliases": [],
+  "category": "Nuts & Seeds",
+  "description": "Mucilaginous seeds that gel in liquid for puddings and drinks.",
+  "nutrients": [
+   "Omega-3 (ALA)",
+   "Fibre",
+   "Calcium"
+  ],
+  "examples": [
+   "Chia pudding",
+   "Smoothies"
+  ],
+  "origin": "Mexico",
+  "image": null
+ },
+ {
+  "id": "sunflower-seeds",
+  "name": "Sunflower Seeds",
+  "aliases": [],
+  "category": "Nuts & Seeds",
+  "description": "Hulled kernels of the giant flower, snacked on or pressed for oil.",
+  "nutrients": [
+   "Vitamin E",
+   "Selenium",
+   "Healthy fats"
+  ],
+  "examples": [
+   "Snacking",
+   "Sunflower oil",
+   "Baking"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "pumpkin-seeds",
+  "name": "Pumpkin Seeds",
+  "aliases": [
+   "pepitas"
+  ],
+  "category": "Nuts & Seeds",
+  "description": "Flat green pepitas roasted crisp for snacking and garnish.",
+  "nutrients": [
+   "Magnesium",
+   "Zinc",
+   "Protein"
+  ],
+  "examples": [
+   "Roasted pepitas",
+   "Granola",
+   "Salad topping"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "pecans",
+  "name": "Pecans",
+  "aliases": [],
+  "category": "Nuts & Seeds",
+  "description": "Buttery sweet nuts that crown pecan pie and pralines.",
+  "nutrients": [
+   "Healthy fats",
+   "Zinc",
+   "Manganese"
+  ],
+  "examples": [
+   "Pecan pie",
+   "Pralines",
+   "Toasted on salads"
+  ],
+  "origin": "North America",
+  "image": null
+ },
+ {
+  "id": "brazil-nuts",
+  "name": "Brazil Nuts",
+  "aliases": [],
+  "category": "Nuts & Seeds",
+  "description": "Large Amazon nuts so selenium-rich one a day covers your needs.",
+  "nutrients": [
+   "Selenium",
+   "Healthy fats",
+   "Magnesium"
+  ],
+  "examples": [
+   "Snacking",
+   "Nut roasts"
+  ],
+  "origin": "Amazon",
+  "image": null
+ },
+ {
+  "id": "basil",
+  "name": "Basil",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Sweet anise-scented herb for pesto, caprese and Thai curries.",
+  "nutrients": [
+   "Vitamin K",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Pesto",
+   "Caprese salad",
+   "Thai basil stir-fry"
+  ],
+  "origin": "India / Italy",
+  "image": null
+ },
+ {
+  "id": "thyme",
+  "name": "Thyme",
+  "aliases": [
+   "scent leaf's cousin (not the same)"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Tiny-leaved herb that anchors jerk seasoning, stews and roasts.",
+  "nutrients": [
+   "Vitamin C",
+   "Thymol"
+  ],
+  "examples": [
+   "Jerk seasoning",
+   "Stews",
+   "Roast chicken"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "rosemary",
+  "name": "Rosemary",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Pine-scented woody herb roasted with potatoes, lamb and breads.",
+  "nutrients": [
+   "Antioxidants",
+   "Iron"
+  ],
+  "examples": [
+   "Roast potatoes",
+   "Focaccia",
+   "Lamb rub"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "oregano",
+  "name": "Oregano",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Pizza's signature herb, good dried or fresh in Mediterranean dishes.",
+  "nutrients": [
+   "Antioxidants",
+   "Vitamin K"
+  ],
+  "examples": [
+   "Pizza",
+   "Greek salad",
+   "Marinades"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "parsley",
+  "name": "Parsley",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Bright finishing herb and the bulk of tabbouleh and chimichurri.",
+  "nutrients": [
+   "Vitamin K",
+   "Vitamin C"
+  ],
+  "examples": [
+   "Tabbouleh",
+   "Chimichurri",
+   "Garnish"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "cilantro",
+  "name": "Cilantro",
+  "aliases": [
+   "coriander leaf",
+   "dhania"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Fresh coriander leaf for salsas, curries and garnishes; loved or genetic-soap-hated.",
+  "nutrients": [
+   "Vitamin K",
+   "Vitamin A"
+  ],
+  "examples": [
+   "Salsa",
+   "Garnish on curries",
+   "Pho"
+  ],
+  "origin": "Mediterranean / Asia",
+  "image": null
+ },
+ {
+  "id": "mint",
+  "name": "Mint",
+  "aliases": [
+   "peppermint",
+   "spearmint"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Cooling herb for teas, mojitos and yoghurt sauces.",
+  "nutrients": [
+   "Vitamin A",
+   "Menthol"
+  ],
+  "examples": [
+   "Mint tea",
+   "Mojito",
+   "Raita"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "sage",
+  "name": "Sage",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Velvety grey-green herb for brown butter, stuffing and sausages.",
+  "nutrients": [
+   "Vitamin K",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Sage brown butter",
+   "Stuffing"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "bay-leaf",
+  "name": "Bay Leaf",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Fragrant leaf simmered whole in stews and stocks, fished out before eating.",
+  "nutrients": [
+   "Essential oils"
+  ],
+  "examples": [
+   "Stews",
+   "Stocks",
+   "Jollof rice"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "curry-leaves",
+  "name": "Curry Leaves",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Citrusy South Indian leaves sizzled in oil to start dals and curries.",
+  "nutrients": [
+   "Antioxidants",
+   "Vitamin A"
+  ],
+  "examples": [
+   "Tempered dal",
+   "Coconut chutney"
+  ],
+  "origin": "South Asia",
+  "image": null
+ },
+ {
+  "id": "lemongrass",
+  "name": "Lemongrass",
+  "aliases": [
+   "citronella grass (not culinary)"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Citrus-scented stalks bruised into Thai soups and teas.",
+  "nutrients": [
+   "Citral",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Tom yum",
+   "Lemongrass tea"
+  ],
+  "origin": "Southeast Asia",
+  "image": null
+ },
+ {
+  "id": "ginger",
+  "name": "Ginger",
+  "aliases": [
+   "fresh ginger",
+   "ginger root"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Fiery rhizome for stir-fries, teas, zobo and baking.",
+  "nutrients": [
+   "Gingerol",
+   "Vitamin C",
+   "Manganese"
+  ],
+  "examples": [
+   "Ginger tea",
+   "Stir-fries",
+   "Zobo spice"
+  ],
+  "origin": "Southeast Asia",
+  "image": null
+ },
+ {
+  "id": "turmeric",
+  "name": "Turmeric",
+  "aliases": [
+   "curcumin"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Golden rhizome powder that colours curries and golden milk.",
+  "nutrients": [
+   "Curcumin",
+   "Manganese"
+  ],
+  "examples": [
+   "Curry powder",
+   "Golden milk",
+   "Rice dishes"
+  ],
+  "origin": "South Asia",
+  "image": null
+ },
+ {
+  "id": "cinnamon",
+  "name": "Cinnamon",
+  "aliases": [
+   "cassia (common supermarket type)"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Warm bark spice for baking, chais and savoury tagines.",
+  "nutrients": [
+   "Antioxidants",
+   "Cinnamaldehyde"
+  ],
+  "examples": [
+   "Baking",
+   "Chai",
+   "Tagines"
+  ],
+  "origin": "Sri Lanka / China",
+  "image": null
+ },
+ {
+  "id": "nutmeg",
+  "name": "Nutmeg",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Warm sweet spice grating over eggnog, bechamel and rice pudding.",
+  "nutrients": [
+   "Myristicin"
+  ],
+  "examples": [
+   "Eggnog",
+   "White sauce",
+   "Rice pudding"
+  ],
+  "origin": "Indonesia",
+  "image": null
+ },
+ {
+  "id": "cloves",
+  "name": "Cloves",
+  "aliases": [
+   "kanumfari"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Intense dried flower buds for hams, teas and spice blends.",
+  "nutrients": [
+   "Eugenol",
+   "Manganese"
+  ],
+  "examples": [
+   "Spike ham",
+   "Chai",
+   "African spice blends"
+  ],
+  "origin": "Indonesia",
+  "image": null
+ },
+ {
+  "id": "cumin",
+  "name": "Cumin",
+  "aliases": [
+   "jeera"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Earthy ground seeds foundational to curries, chili and taco seasoning.",
+  "nutrients": [
+   "Iron",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Curries",
+   "Chili con carne",
+   "Taco seasoning"
+  ],
+  "origin": "Middle East",
+  "image": null
+ },
+ {
+  "id": "coriander-seed",
+  "name": "Coriander Seed",
+  "aliases": [
+   "coriander (seed)"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Citrusy seeds ground into curries and pickling spice.",
+  "nutrients": [
+   "Antioxidants"
+  ],
+  "examples": [
+   "Curry powder",
+   "Pickling",
+   "Sausage"
+  ],
+  "origin": "Mediterranean",
+  "image": null
+ },
+ {
+  "id": "cardamom",
+  "name": "Cardamom",
+  "aliases": [
+   "elaichi"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Perfumed pods for kheer, Scandinavian buns and Turkish coffee.",
+  "nutrients": [
+   "Manganese"
+  ],
+  "examples": [
+   "Kheer",
+   "Cardamom buns",
+   "Coffee"
+  ],
+  "origin": "India",
+  "image": null
+ },
+ {
+  "id": "black-pepper",
+  "name": "Black Pepper",
+  "aliases": [
+   "peppercorns"
+  ],
+  "category": "Herbs & Spices",
+  "description": "The world's most traded spice, ground over everything savoury.",
+  "nutrients": [
+   "Piperine",
+   "Manganese"
+  ],
+  "examples": [
+   "Seasoning",
+   "Steak au poivre",
+   "Salads"
+  ],
+  "origin": "India",
+  "image": null
+ },
+ {
+  "id": "paprika",
+  "name": "Paprika",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "Mild red pepper powder that colours goulash and devilled eggs.",
+  "nutrients": [
+   "Vitamin A",
+   "Capsaicin (hot types)"
+  ],
+  "examples": [
+   "Goulash",
+   "Devilled eggs",
+   "Paprika chicken"
+  ],
+  "origin": "Central Europe / Americas",
+  "image": null
+ },
+ {
+  "id": "cayenne",
+  "name": "Cayenne",
+  "aliases": [
+   "cayenne pepper"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Hot thin pepper powder for heat in sauces and spice rubs.",
+  "nutrients": [
+   "Capsaicin",
+   "Vitamin A"
+  ],
+  "examples": [
+   "Hot sauce",
+   "Spice rubs",
+   "Cayenne tea"
+  ],
+  "origin": "Americas",
+  "image": null
+ },
+ {
+  "id": "saffron",
+  "name": "Saffron",
+  "aliases": [],
+  "category": "Herbs & Spices",
+  "description": "The most expensive spice by weight: crocus stigmas that dye rice gold.",
+  "nutrients": [
+   "Crocin",
+   "Safranal"
+  ],
+  "examples": [
+   "Paella",
+   "Biryani",
+   "Risotto alla milanese"
+  ],
+  "origin": "Mediterranean / Persia",
+  "image": null
+ },
+ {
+  "id": "vanilla",
+  "name": "Vanilla",
+  "aliases": [
+   "vanilla bean"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Orchid pods cured into the world's favourite baking flavour.",
+  "nutrients": [
+   "Vanillin"
+  ],
+  "examples": [
+   "Cakes",
+   "Ice cream",
+   "Custards"
+  ],
+  "origin": "Mexico",
+  "image": null
+ },
+ {
+  "id": "curry-powder",
+  "name": "Curry Powder",
+  "aliases": [
+   "madras curry powder"
+  ],
+  "category": "Herbs & Spices",
+  "description": "A blend of turmeric, coriander, cumin and more, a British invention embraced worldwide.",
+  "nutrients": [
+   "Blended spices"
+  ],
+  "examples": [
+   "Curries",
+   "Rice",
+   "Marinades"
+  ],
+  "origin": "British-Indian blend",
+  "image": null
+ },
+ {
+  "id": "suya-spice",
+  "name": "Suya Spice",
+  "aliases": [
+   "yaji"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Yaji: groundnut, ginger, chili and more dusted over skewered meat.",
+  "nutrients": [
+   "Protein (groundnut)",
+   "Capsaicin"
+  ],
+  "examples": [
+   "Suya",
+   "Grilled fish",
+   "Roasted plantain"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "uziza",
+  "name": "Uziza",
+  "aliases": [
+   "west african black pepper"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Peppery West African leaves and seeds that heat soups and pepper soup.",
+  "nutrients": [
+   "Piperine-like compounds"
+  ],
+  "examples": [
+   "Pepper soup",
+   "Uziza soup"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "scent-leaf",
+  "name": "Scent Leaf",
+  "aliases": [
+   "african basil",
+   "efirin",
+   "nchanwu"
+  ],
+  "category": "Herbs & Spices",
+  "description": "Ocimum gratissimum, a peppery basil cousin finishing pepper soup and ofada stews.",
+  "nutrients": [
+   "Essential oils",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Pepper soup",
+   "Ofada stew (ayamase)"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "honey",
+  "name": "Honey",
+  "aliases": [
+   "raw honey"
+  ],
+  "category": "Sweeteners",
+  "description": "Bees' nectar syrup, in raw comb or processed, for tea, baking and glazes.",
+  "nutrients": [
+   "Natural sugars",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Tea",
+   "Glazes",
+   "Honeycomb"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "cane-sugar",
+  "name": "Cane Sugar",
+  "aliases": [
+   "white sugar",
+   "sugar"
+  ],
+  "category": "Sweeteners",
+  "description": "Refined sweetener from sugarcane, granulated for baking and drinks.",
+  "nutrients": [
+   "Sucrose (energy)"
+  ],
+  "examples": [
+   "Baking",
+   "Sweetening tea",
+   "Caramel"
+  ],
+  "origin": "South Asia",
+  "image": null
+ },
+ {
+  "id": "maple-syrup",
+  "name": "Maple Syrup",
+  "aliases": [],
+  "category": "Sweeteners",
+  "description": "Boiled-down maple sap graded by colour, poured over pancakes.",
+  "nutrients": [
+   "Manganese",
+   "Natural sugars"
+  ],
+  "examples": [
+   "Pancakes",
+   "Baking",
+   "Glazes"
+  ],
+  "origin": "North America",
+  "image": null
+ },
+ {
+  "id": "jaggery",
+  "name": "Jaggery",
+  "aliases": [
+   "gur",
+   "unrefined sugar"
+  ],
+  "category": "Sweeteners",
+  "description": "Unrefined cane blocks with caramel depth, melted into dals and sweets.",
+  "nutrients": [
+   "Iron (dark varieties)",
+   "Sucrose"
+  ],
+  "examples": [
+   "Chai",
+   "Sweets",
+   "Jaggery rice"
+  ],
+  "origin": "South Asia",
+  "image": null
+ },
+ {
+  "id": "molasses",
+  "name": "Molasses",
+  "aliases": [
+   "black treacle"
+  ],
+  "category": "Sweeteners",
+  "description": "Dark syrup left from sugar refining, giving gingerbread its depth.",
+  "nutrients": [
+   "Iron",
+   "Calcium",
+   "Potassium"
+  ],
+  "examples": [
+   "Gingerbread",
+   "Baked beans",
+   "Brown sugar"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "stevia",
+  "name": "Stevia",
+  "aliases": [
+   "steviol glycosides"
+  ],
+  "category": "Sweeteners",
+  "description": "Zero-calorie leaf sweetener hundreds of times sweeter than sugar.",
+  "nutrients": [
+   "No calories"
+  ],
+  "examples": [
+   "Drinks",
+   "Baking blends"
+  ],
+  "origin": "Paraguay",
+  "image": null
+ },
+ {
+  "id": "water",
+  "name": "Water",
+  "aliases": [],
+  "category": "Beverages",
+  "description": "The drink of life; pure, mineral or sparkling, and the base of every other.",
+  "nutrients": [
+   "Hydration",
+   "Minerals (mineral water)"
+  ],
+  "examples": [
+   "Drinking",
+   "Cooking",
+   "Sparkling water"
+  ],
+  "origin": "Global",
+  "image": null
+ },
+ {
+  "id": "coffee",
+  "name": "Coffee",
+  "aliases": [
+   "espresso"
+  ],
+  "category": "Beverages",
+  "description": "Roasted bean brew, drunk black, milky or spiced from Addis to Milan.",
+  "nutrients": [
+   "Caffeine",
+   "Antioxidants"
+  ],
+  "examples": [
+   "Black coffee",
+   "Latte",
+   "Cafe au lait"
+  ],
+  "origin": "Ethiopia",
+  "image": null
+ },
+ {
+  "id": "tea",
+  "name": "Tea",
+  "aliases": [
+   "black tea",
+   "chai"
+  ],
+  "category": "Beverages",
+  "description": "The world's most drunk prepared beverage, from builder's black to jasmine.",
+  "nutrients": [
+   "Caffeine",
+   "Polyphenols"
+  ],
+  "examples": [
+   "Milk tea",
+   "Green tea",
+   "Chai"
+  ],
+  "origin": "China",
+  "image": null
+ },
+ {
+  "id": "green-tea",
+  "name": "Green Tea",
+  "aliases": [
+   "matcha"
+  ],
+  "category": "Beverages",
+  "description": "Unoxidized tea drunk for its fresh taste and catechin antioxidants.",
+  "nutrients": [
+   "Catechins",
+   "Caffeine (mild)"
+  ],
+  "examples": [
+   "Matcha",
+   "Sencha",
+   "Iced green tea"
+  ],
+  "origin": "China / Japan",
+  "image": null
+ },
+ {
+  "id": "cocoa",
+  "name": "Cocoa",
+  "aliases": [
+   "chocolate"
+  ],
+  "category": "Beverages",
+  "description": "Roasted cacao ground into drinking chocolate and eaten as chocolate.",
+  "nutrients": [
+   "Flavonoids",
+   "Theobromine",
+   "Iron"
+  ],
+  "examples": [
+   "Hot chocolate",
+   "Chocolate bars",
+   "Cocoa powder baking"
+  ],
+  "origin": "Mesoamerica",
+  "image": null
+ },
+ {
+  "id": "zobo",
+  "name": "Zobo",
+  "aliases": [
+   "hibiscus tea",
+   "sorrel drink",
+   "bissap"
+  ],
+  "category": "Beverages",
+  "description": "Deep-red hibiscus infusion brewed with ginger, cloves and pineapple.",
+  "nutrients": [
+   "Vitamin C",
+   "Anthocyanins"
+  ],
+  "examples": [
+   "Chilled zobo",
+   "With ginger and pineapple"
+  ],
+  "origin": "West Africa",
+  "image": null
+ },
+ {
+  "id": "palm-wine",
+  "name": "Palm Wine",
+  "aliases": [
+   "emu",
+   "toddy"
+  ],
+  "category": "Beverages",
+  "description": "Naturally fermented sap tapped from palms, sweet when fresh and sour by night.",
+  "nutrients": [
+   "Natural sugars",
+   "B vitamins (trace)"
+  ],
+  "examples": [
+   "Fresh from the tapper",
+   "With peppered meat"
+  ],
+  "origin": "Africa / Asia",
+  "image": null
+ },
+ {
+  "id": "kunu",
+  "name": "Kunu",
+  "aliases": [
+   "kunu zaki"
+  ],
+  "category": "Beverages",
+  "description": "Hausa grain drink of millet or sorghum spiced with ginger and cloves.",
+  "nutrients": [
+   "Carbohydrates",
+   "B vitamins"
+  ],
+  "examples": [
+   "Kunu zaki chilled",
+   "With kosai"
+  ],
+  "origin": "West Africa (Sahel)",
+  "image": null
+ },
+ {
+  "id": "soy-milk",
+  "name": "Soy Milk",
+  "aliases": [
+   "soya milk"
+  ],
+  "category": "Beverages",
+  "description": "Plant milk ground from soybeans, fortified and foamed into lattes.",
+  "nutrients": [
+   "Protein",
+   "Calcium (fortified)"
+  ],
+  "examples": [
+   "Drunk plain",
+   "Lattes",
+   "Cereal"
+  ],
+  "origin": "China",
+  "image": null
+ }
+]

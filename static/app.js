@@ -29,7 +29,7 @@ async function loadFoods() {
 }
 function card(f) {
     return `<button class="card" data-id="${esc(f.id)}">
-    <span class="ph"><img src="${esc(f.image)}" alt="" loading="lazy" /></span>
+    <span class="ph">${f.image ? `<img src="${esc(f.image)}" alt="" loading="lazy" />` : `<span class="ph-fallback">${esc(f.name.charAt(0))}</span>`}</span>
     <span class="name">${esc(f.name)}</span>
     <span class="meta">${esc(f.category)}</span>
   </button>`;
@@ -38,9 +38,9 @@ async function openDetail(id) {
     const f = await api(`/api/foods/${encodeURIComponent(id)}`);
     detail.innerHTML = `
     <button class="close" aria-label="Close">×</button>
-    <img class="d-img" src="${esc(f.image)}" alt="${esc(f.name)}" />
+    ${f.image ? `<img class="d-img" src="${esc(f.image)}" alt="${esc(f.name)}" />` : ""}
     <div class="d-body">
-      <span class="d-cat">${esc(f.category)}</span>
+      <span class="d-cat">${esc(f.category)}${f.origin ? ` · ${esc(f.origin)}` : ""}</span>
       <h2 id="detail-title">${esc(f.name)}</h2>
       <p>${esc(f.description)}</p>
       <h3>Key nutrients</h3>${items(f.nutrients)}
